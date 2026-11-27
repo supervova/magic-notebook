@@ -615,7 +615,7 @@
       }
     }
 
-    /* Keep side screenshots at their native CSS width; crop toward the copy. */
+    /* Keep side screenshots at their native CSS width; crop at the outer edge. */
     .slide-2,
     .slide-3,
     .slide-4 {
@@ -633,8 +633,6 @@
       --slide-border: var(--slide-bg);
 
       @media (--tablet) {
-        --slide-img-position: right top;
-
         figure {
           border-radius: var(--radius-md) 0 0 var(--radius-md);
           box-shadow:
@@ -663,7 +661,7 @@
       }
 
       @media (--tablet) {
-        --slide-img-position: left top;
+        --slide-img-position: right top;
         --slide-copy-padding-x-start: 0;
         --slide-copy-padding-x-end: var(--size-6);
 

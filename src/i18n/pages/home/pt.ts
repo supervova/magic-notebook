@@ -12,7 +12,7 @@ export const pt = {
     },
     eyebrow: 'Editor de texto',
     title: 'Escreva do seu jeito. Escreva melhor',
-    desc: 'Um app tranquilo para quem só quer escrever. <span class="text-brand">✔︎</span> Sem interfaces carregadas. <span class="text-brand">✔︎</span> Sem sistemas complicados. <span class="text-brand">✔︎</span> Sem serviços em nuvem. Basta abrir uma pasta e começar.',
+    desc: 'Um app tranquilo para quem só quer escrever. <span class="text-brand">✔︎</span> Sem interfaces carregadas. <span class="text-brand">✔︎</span> Sem sistemas complicados. <span class="text-brand">✔︎</span> Sem serviços em nuvem. Basta abrir uma pasta e começar.',
     alt: 'Anna, sua assistente de IA',
     linkPrimary: 'Baixar',
     linkSecondary: 'Assistir',

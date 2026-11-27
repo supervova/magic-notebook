@@ -12,7 +12,7 @@ export const ja = {
     },
     eyebrow: 'テキストエディタ',
     title: '自分の言葉で。もっと自然に書く',
-    desc: 'ただ書きたい人のための、心地よいエディタです。 <span class="text-brand">✔︎</span> ごちゃごちゃしたUIなし。 <span class="text-brand">✔︎</span> 複雑な仕組みなし。 <span class="text-brand">✔︎</span> クラウドサービスなし。フォルダを開いて、そのまま書き始めるだけ。',
+    desc: 'ただ書きたい人のための、心地よいエディタです。 <span class="text-brand">✔︎</span> ごちゃごちゃしたUIなし。 <span class="text-brand">✔︎</span> 複雑な仕組みなし。 <span class="text-brand">✔︎</span> クラウドサービスなし。フォルダを開いて、そのまま書き始めるだけ。',
     alt: 'AIアシスタントのアンナ',
     linkPrimary: 'ダウンロード',
     linkSecondary: '動画を見る',

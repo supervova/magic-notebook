@@ -12,7 +12,7 @@ export const zh = {
     },
     eyebrow: '文本编辑器',
     title: '自己写。轻松写',
-    desc: '为那些只想安静写作的人准备的舒适应用。 <span class="text-brand">✔︎</span> 没有臃肿界面。 <span class="text-brand">✔︎</span> 没有复杂系统。 <span class="text-brand">✔︎</span> 没有云服务。只需打开文件夹，开始写作。',
+    desc: '为那些只想安静写作的人准备的舒适应用。 <span class="text-brand">✔︎</span> 没有臃肿界面。 <span class="text-brand">✔︎</span> 没有复杂系统。 <span class="text-brand">✔︎</span> 没有云服务。只需打开文件夹，开始写作。',
     alt: '你的 AI 助手安娜',
     linkPrimary: '下载',
     linkSecondary: '观看视频',

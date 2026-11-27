@@ -12,7 +12,7 @@ export const it = {
     },
     eyebrow: 'Editor di testo',
     title: 'Scrivi. Senza distrazioni.',
-    desc: 'Un editor tranquillo per chi vuole semplicemente scrivere. <span class="text-brand">✔︎</span> Niente interfacce sovraccariche. <span class="text-brand">✔︎</span> Niente sistemi complicati. <span class="text-brand">✔︎</span> Niente servizi cloud. Apri una cartella e inizia a scrivere.',
+    desc: 'Un editor tranquillo per chi vuole semplicemente scrivere. <span class="text-brand">✔︎</span> Niente interfacce sovraccariche. <span class="text-brand">✔︎</span> Niente sistemi complicati. <span class="text-brand">✔︎</span> Niente servizi cloud. Apri una cartella e inizia a scrivere.',
     alt: 'Anna, la tua assistente IA',
     linkPrimary: 'Scarica',
     linkSecondary: 'Guarda',

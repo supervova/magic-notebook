@@ -12,7 +12,7 @@ export const fr = {
     },
     eyebrow: 'Éditeur de texte',
     title: 'Écrivez vous-même. Écrivez plus simplement',
-    desc: 'Une application pensée pour celles et ceux qui veulent simplement écrire. <span class="text-brand">✔︎</span> Sans interfaces surchargées. <span class="text-brand">✔︎</span> Sans systèmes compliqués. <span class="text-brand">✔︎</span> Sans services cloud. Ouvrez un dossier et commencez à écrire.',
+    desc: 'Une application pensée pour celles et ceux qui veulent simplement écrire. <span class="text-brand">✔︎</span> Sans interfaces surchargées. <span class="text-brand">✔︎</span> Sans systèmes compliqués. <span class="text-brand">✔︎</span> Sans services cloud. Ouvrez un dossier et commencez à écrire.',
     alt: 'Anna, votre assistante IA',
     linkPrimary: 'Télécharger',
     linkSecondary: 'Voir la vidéo',

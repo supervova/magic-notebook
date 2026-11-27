@@ -12,7 +12,7 @@ export const de = {
     },
     eyebrow: 'Texteditor',
     title: 'Selbst schreiben. Einfach schreiben',
-    desc: 'Eine angenehme App für alle, die einfach nur schreiben möchten. <span class="text-brand">✔︎</span> Keine überladenen Oberflächen. <span class="text-brand">✔︎</span> Keine komplizierten Systeme. <span class="text-brand">✔︎</span> Keine Cloud-Zwänge. Einfach: Ordner öffnen und losschreiben.',
+    desc: 'Eine angenehme App für alle, die einfach nur schreiben möchten. <span class="text-brand">✔︎</span> Keine überladenen Oberflächen. <span class="text-brand">✔︎</span> Keine komplizierten Systeme. <span class="text-brand">✔︎</span> Keine Cloud-Zwänge. Einfach: Ordner öffnen und losschreiben.',
     alt: 'Anna, Ihre KI-Assistentin',
     linkPrimary: 'Download',
     linkSecondary: 'Video ansehen',

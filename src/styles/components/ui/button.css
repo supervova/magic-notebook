@@ -197,7 +197,7 @@
 
   .btn-lg {
     --button-font-weight: 500;
-    --button-radius: 14px;
+    --button-radius: calc(14px * var(--sqrl-factor));
     --button-height: var(--size-7);
   }
 

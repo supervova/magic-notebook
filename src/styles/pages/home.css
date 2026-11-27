@@ -264,7 +264,7 @@
 
       @media (--laptop) {
         --button-height: var(--size-5);
-        --button-radius: 13px;
+        --button-radius: calc(13px * var(--sqrl-factor));
       }
     }
 

@@ -59,6 +59,7 @@
     border: 1px solid var(--field-border-color);
     border-radius: var(--field-radius);
     color: var(--color-text);
+    corner-shape: squircle;
     display: block;
     font-size: inherit;
     line-height: inherit;

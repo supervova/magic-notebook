@@ -14,7 +14,7 @@ import BaseLayout from '../layouts/base.astro';
 import type { Locale } from '../i18n/config';
 import type { commonDictionaries } from '../i18n/config';
 import type { pageDictionaries } from '../i18n/config';
-import { getLocalizedAlternates } from '../i18n/utils';
+import { getLocalizedAlternates, getLocalizedPath } from '../i18n/utils';
 
 import '../styles/pages/home.css';
 
@@ -62,8 +62,10 @@ const windowsDownloadHref = appLinks.downloads.windows;
     <HeroSection
       baseCopy={baseCopy}
       heroCopy={heroCopy}
+      macosAppStoreHref={macosAppStoreHref}
       macosDownloadHref={macosDownloadHref}
       windowsDownloadHref={windowsDownloadHref}
+      whatsNewHref={getLocalizedPath(locale, 'whats-new')}
     />
     <PreviewSection carouselCopy={previewCopy} />
     <WhySection baseCopy={baseCopy} whyCopy={whyCopy} />

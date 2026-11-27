@@ -53,10 +53,11 @@
 
   /* figure */.icon-badge {
     --icon-badge-size: var(--size-7);
-    --icon-badge-radius: 14px;
+    --icon-badge-radius: calc(14px * var(--sqrl-factor));
 
     background: var(--color-bg-brand);
     border-radius: var(--icon-badge-radius);
+    corner-shape: squircle;
     display: flex;
     align-items: center;
     justify-content: center;

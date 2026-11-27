@@ -17,6 +17,7 @@
 
     background-color: var(--accordion-bg);
     border-radius: var(--accordion-radius);
+    corner-shape: squircle;
     display: block;
     padding: var(--size-1h) var(--size-2h) var(--size-2);
     overflow: hidden;

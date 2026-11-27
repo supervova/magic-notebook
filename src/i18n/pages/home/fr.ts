@@ -4,6 +4,12 @@ export const fr = {
     desc: 'Une application simple pour écrire des notes, des articles et des documents',
   },
   hero: {
+    orbitLinks: {
+      link01: 'App Store',
+      link02: 'Petites améliorations',
+      link03: 'Petites corrections',
+      link04: 'Mac App Store',
+    },
     eyebrow: 'Éditeur de texte',
     title: 'Écrivez vous-même. Écrivez plus simplement',
     desc: 'Une application pensée pour celles et ceux qui veulent simplement écrire. <span class="text-brand">✔︎</span> Sans interfaces surchargées. <span class="text-brand">✔︎</span> Sans systèmes compliqués. <span class="text-brand">✔︎</span> Sans services cloud. Ouvrez un dossier et commencez à écrire.',

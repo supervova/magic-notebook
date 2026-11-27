@@ -48,6 +48,7 @@
     border-width: var(--button-border-width);
     box-shadow: var(--button-shadow);
     color: var(--button-color);
+    corner-shape: squircle;
     cursor: pointer;
     display: inline-flex;
     align-items: center;
@@ -134,14 +135,14 @@
     --button-color: var(--color-text-brand);
     --button-border-color: var(--color-border);
     --button-border-width: 1px;
-    --button-bg-hover: color-mix(in oklch, var(--color-brand) 10%, transparent);
+    --button-bg-hover: color-mix(in srgb, var(--color-brand) 10%, transparent);
   }
 
   .btn-ghost {
     --button-bg: transparent;
     --button-color: var(--color-text-brand);
     --button-border-color: transparent;
-    --button-bg-hover: color-mix(in oklch, var(--color-brand) 10%, transparent);
+    --button-bg-hover: color-mix(in srgb, var(--color-brand) 10%, transparent);
   }
 
   .btn-link {
@@ -159,7 +160,7 @@
 
   .btn-close {
     --button-bg: var(--color-bg);
-    --button-hover: color-mix(in oklch, var(--button-bg) 80%, var(--color-negative));
+    --button-hover: color-mix(in oklab, var(--button-bg) 80%, var(--color-negative));
     --button-padding-x-start: 0;
     --button-padding-x-end: 0;
     --button-height: var(--size-3);
@@ -167,6 +168,7 @@
 
     border-radius: 50%;
     box-shadow: var(--shadow-z1);
+    corner-shape: round;
     position: relative;
     width: var(--button-height);
 

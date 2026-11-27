@@ -4,6 +4,12 @@ export const de = {
     desc: 'Eine einfache App für Notizen, Artikel und Dokumente',
   },
   hero: {
+    orbitLinks: {
+      link01: 'App Store',
+      link02: 'Kleine Verbesserungen',
+      link03: 'Kleine Fehlerbehebungen',
+      link04: 'Mac App Store',
+    },
     eyebrow: 'Texteditor',
     title: 'Selbst schreiben. Einfach schreiben',
     desc: 'Eine angenehme App für alle, die einfach nur schreiben möchten. <span class="text-brand">✔︎</span> Keine überladenen Oberflächen. <span class="text-brand">✔︎</span> Keine komplizierten Systeme. <span class="text-brand">✔︎</span> Keine Cloud-Zwänge. Einfach: Ordner öffnen und losschreiben.',

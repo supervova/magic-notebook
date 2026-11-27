@@ -37,6 +37,7 @@
       background-image: var(--card-media-image, none);
       background-repeat: no-repeat;
       border-radius: var(--radius-base);
+      corner-shape: squircle;
       display: flex;
       justify-content: center;
       width: 100%;

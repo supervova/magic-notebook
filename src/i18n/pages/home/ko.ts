@@ -4,6 +4,12 @@ export const ko = {
     desc: '메모, 글, 문서를 쓰기 위한 심플한 앱',
   },
   hero: {
+    orbitLinks: {
+      link01: 'App Store',
+      link02: '작은 개선 사항',
+      link03: '작은 오류 수정',
+      link04: 'Mac App Store',
+    },
     eyebrow: '텍스트 에디터',
     title: '직접 쓰세요. 더 편하게 쓰세요',
     desc: '그저 글을 쓰고 싶은 사람들을 위한 편안한 앱입니다. <span class="text-brand">✔︎</span> 복잡한 인터페이스 없이. <span class="text-brand">✔︎</span> 어려운 시스템 없이. <span class="text-brand">✔︎</span> 클라우드 서비스 없이. 폴더를 열고 바로 글을 쓰기만 하면 됩니다.',

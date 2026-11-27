@@ -4,6 +4,12 @@ export const pt = {
     desc: 'Magic Notebook é um app de escrita para desktop feito para blogueiros, jornalistas e autores.',
   },
   hero: {
+    orbitLinks: {
+      link01: 'App Store',
+      link02: 'Pequenas melhorias',
+      link03: 'Pequenas correções',
+      link04: 'Mac App Store',
+    },
     eyebrow: 'Editor de texto',
     title: 'Escreva do seu jeito. Escreva melhor',
     desc: 'Um app tranquilo para quem só quer escrever. <span class="text-brand">✔︎</span> Sem interfaces carregadas. <span class="text-brand">✔︎</span> Sem sistemas complicados. <span class="text-brand">✔︎</span> Sem serviços em nuvem. Basta abrir uma pasta e começar.',

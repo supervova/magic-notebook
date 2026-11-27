@@ -4,6 +4,12 @@ export const zh = {
     desc: '一款用于撰写笔记、文章和文档的简洁应用',
   },
   hero: {
+    orbitLinks: {
+      link01: 'App Store',
+      link02: '细节改进',
+      link03: '问题修复',
+      link04: 'Mac App Store',
+    },
     eyebrow: '文本编辑器',
     title: '自己写。轻松写',
     desc: '为那些只想安静写作的人准备的舒适应用。 <span class="text-brand">✔︎</span> 没有臃肿界面。 <span class="text-brand">✔︎</span> 没有复杂系统。 <span class="text-brand">✔︎</span> 没有云服务。只需打开文件夹，开始写作。',

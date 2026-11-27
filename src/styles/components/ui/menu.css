@@ -79,6 +79,7 @@
       border: 0;
       border-radius: var(--radius-sm);
       color: var(--menu-color);
+      corner-shape: squircle;
       cursor: pointer;
       display: flex;
       align-items: center;

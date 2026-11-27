@@ -12,7 +12,7 @@
     --carousel-action-bg-hover: var(--color-bg-brand);
     --carousel-action-size: var(--size-5);
 
-    --carousel-dot-bg: color-mix(in oklch, var(--color-text-03) 32%, transparent);
+    --carousel-dot-bg: color-mix(in srgb, var(--color-text-03) 32%, transparent);
     --carousel-dot-bg-active: var(--color-brand);
     --carousel-dot-size: var(--size-1);
 
@@ -121,6 +121,7 @@
       background: var(--carousel-dot-bg);
       border: 0;
       border-radius: var(--radius-pill);
+      corner-shape: round;
       cursor: pointer;
       display: inline-flex;
       padding: 0;
@@ -136,7 +137,7 @@
 
       @media (any-hover: hover) {
         &:hover {
-          background: color-mix(in oklch, var(--carousel-dot-bg-active) 64%, transparent);
+          background: color-mix(in srgb, var(--carousel-dot-bg-active) 64%, transparent);
         }
       }
     }

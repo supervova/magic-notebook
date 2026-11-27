@@ -36,10 +36,10 @@
     --color-text-03-light: hsl(0 0% 100% / 0.38);
 
     --color-link: var(--color-text-info);
-    --color-link-hover: color-mix(in oklch, var(--color-link) 80%, #fff);
-    --color-link-visited: color-mix(in oklch, var(--color-link) 85%, #000);
+    --color-link-hover: color-mix(in oklab, var(--color-link) 80%, #fff);
+    --color-link-visited: color-mix(in oklab, var(--color-link) 85%, #000);
 
-    --color-bg-alpha: color-mix(in oklab, var(--color-bg) 88%, transparent);
+    --color-bg-alpha: color-mix(in srgb, var(--color-bg) 88%, transparent);
 
     --color-gradient-brand-crimson:
       hsl(10 87% 69%),
@@ -71,7 +71,7 @@
       hsl(from var(--color-bg) h s l / 0.05) 80%, hsl(from var(--color-bg) h s l / 0);
 
     /* Scroll */
-    --color-scroll-thumb: color-mix(in oklch, var(--color-text-03) 80%, transparent);
+    --color-scroll-thumb: color-mix(in srgb, var(--color-text-03) 80%, transparent);
     --color-scroll-track: transparent;
 
     /* Backdrop filters */
@@ -200,13 +200,20 @@
     /* #region: 🌀 SHAPE                                                      */
     /* ---------------------------------------------------------------------- */
 
-    --radius-xs: var(--size-half);
-    --radius-sm: var(--size-1);
-    --radius-base: var(--size-1h);
-    --radius-md: var(--size-2);
-    --radius-lg: var(--size-3);
-    --radius-xl: var(--size-4);
+    --sqrl-factor: 1;
+
+    --radius-xs: calc(var(--size-half) * var(--sqrl-factor));
+    --radius-sm: calc(var(--size-1) * var(--sqrl-factor));
+    --radius-base: calc(var(--size-1h) * var(--sqrl-factor));
+    --radius-md: calc(var(--size-2) * var(--sqrl-factor));
+    --radius-lg: calc(var(--size-3) * var(--sqrl-factor));
+    --radius-xl: calc(var(--size-4) * var(--sqrl-factor));
     --radius-pill: 100vmax;
+
+    @supports (corner-shape: squircle) {
+      /* Compensate for the squircle's optical curvature. */
+      --sqrl-factor: 1.841;
+    }
 
     --border-width: 1px;
 

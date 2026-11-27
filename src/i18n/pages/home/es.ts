@@ -4,6 +4,12 @@ export const es = {
     desc: 'Una app sencilla para notas, artículos y documentos',
   },
   hero: {
+    orbitLinks: {
+      link01: 'App Store',
+      link02: 'Pequeñas mejoras',
+      link03: 'Pequeñas correcciones',
+      link04: 'Mac App Store',
+    },
     eyebrow: 'Editor de texto',
     title: 'Escribe por tu cuenta. Solo escribe',
     desc: 'Una app cómoda para quienes solo quieren escribir. <span class="text-brand">✔︎</span> Sin interfaces recargadas. <span class="text-brand">✔︎</span> Sin sistemas complicados. <span class="text-brand">✔︎</span> Sin dependencia de la nube. Solo abre una carpeta y empieza.',

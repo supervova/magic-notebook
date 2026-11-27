@@ -4,6 +4,12 @@ export const it = {
     desc: 'Un editor Markdown minimalista per chi vuole semplicemente scrivere. Niente sistemi complicati, niente sovraccarico, niente cloud.',
   },
   hero: {
+    orbitLinks: {
+      link01: 'App Store',
+      link02: 'Piccoli miglioramenti',
+      link03: 'Piccole correzioni',
+      link04: 'Mac App Store',
+    },
     eyebrow: 'Editor di testo',
     title: 'Scrivi. Senza distrazioni.',
     desc: 'Un editor tranquillo per chi vuole semplicemente scrivere. <span class="text-brand">✔︎</span> Niente interfacce sovraccariche. <span class="text-brand">✔︎</span> Niente sistemi complicati. <span class="text-brand">✔︎</span> Niente servizi cloud. Apri una cartella e inizia a scrivere.',

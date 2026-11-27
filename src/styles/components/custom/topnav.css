@@ -11,7 +11,7 @@
     --banner-logomark: 32px;
     --banner-start-bg: calc(50% - 132px) 0;
 
-    background: color-mix(in oklch, var(--color-bg-02) 90%, var(--color-bg));
+    background: color-mix(in oklab, var(--color-bg-02) 90%, var(--color-bg));
 
     @media (--tablet) {
       --banner-font-size: var(--font-size-title);

@@ -9,6 +9,7 @@
 
     background: var(--contact-panel-bg);
     border-radius: var(--contact-panel-radius);
+    corner-shape: squircle;
     padding: var(--size-2);
 
     @media (--tablet) {

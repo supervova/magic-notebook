@@ -87,6 +87,7 @@
       border-radius: var(--modal-radius-mobile) var(--modal-radius-mobile) 0 0;
       box-shadow: var(--modal-shadow);
       color: var(--modal-text);
+      corner-shape: squircle;
       display: flex;
       flex-direction: column;
       opacity: 1;

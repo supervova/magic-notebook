@@ -25,7 +25,7 @@
     --color-bg-z2: var(--color-bg-z1);
     --color-bg-z3: var(--color-bg-z1);
     --color-bg-inverse: hsl(var(--h) var(--s-min) 24%);
-    --color-fill-interactive: color-mix(in oklch, var(--color-link) 12%, transparent);
+    --color-fill-interactive: color-mix(in srgb, var(--color-link) 12%, transparent);
     --color-fill: hsl(var(--h) var(--s-min) 10% / 0.03);
     --color-backdrop: hsl(var(--h) var(--s-min) 10% / 0.5);
 
@@ -88,7 +88,7 @@
     --color-text-positive: hsl(var(--h-green) var(--s) 25%);
     --color-text-02-positive: hsl(var(--h-green) var(--s) 32%);
 
-    --color-focus: color-mix(in oklch, var(--color-brand) 55%, transparent);
+    --color-focus: color-mix(in srgb, var(--color-brand) 55%, transparent);
 
     /* #endregion */
 

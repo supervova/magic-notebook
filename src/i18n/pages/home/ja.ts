@@ -4,6 +4,12 @@ export const ja = {
     desc: 'メモ、記事、ドキュメントを書くためのシンプルなアプリ',
   },
   hero: {
+    orbitLinks: {
+      link01: 'App Store',
+      link02: '細かな改善',
+      link03: '軽微な修正',
+      link04: 'Mac App Store',
+    },
     eyebrow: 'テキストエディタ',
     title: '自分の言葉で。もっと自然に書く',
     desc: 'ただ書きたい人のための、心地よいエディタです。 <span class="text-brand">✔︎</span> ごちゃごちゃしたUIなし。 <span class="text-brand">✔︎</span> 複雑な仕組みなし。 <span class="text-brand">✔︎</span> クラウドサービスなし。フォルダを開いて、そのまま書き始めるだけ。',

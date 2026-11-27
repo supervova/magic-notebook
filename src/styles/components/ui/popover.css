@@ -88,6 +88,7 @@
       border-radius: var(--popover-radius);
       box-shadow: var(--popover-shadow);
       color: var(--popover-color);
+      corner-shape: squircle;
       display: flex;
       align-items: var(--popover-align);
       flex-direction: column;

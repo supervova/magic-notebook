@@ -8,6 +8,7 @@ import imgLogoEyebrow from '../../../assets/img/pages/home/logo-eyebrow.png';
 
 interface BaseCopy {
   app: string;
+  downloadAppStore: string;
   downloadMacos: string;
   downloadOptions: string;
   downloadWindows: string;
@@ -19,6 +20,7 @@ interface BaseCopy {
 }
 
 interface HeroCopy {
+  orbitLinks: Record<'link01' | 'link02' | 'link03' | 'link04', string>;
   alt: string;
   desc: string;
   eyebrow: string;
@@ -32,11 +34,13 @@ interface HeroCopy {
 interface Props {
   baseCopy: BaseCopy;
   heroCopy: HeroCopy;
+  whatsNewHref: string;
+  macosAppStoreHref: string;
   macosDownloadHref: string;
   windowsDownloadHref: string;
 }
 
-const { baseCopy, heroCopy, macosDownloadHref, windowsDownloadHref } = Astro.props;
+const { baseCopy, heroCopy, macosAppStoreHref, macosDownloadHref, windowsDownloadHref, whatsNewHref } = Astro.props;
 ---
 
 <section class='hero'>
@@ -74,6 +78,9 @@ const { baseCopy, heroCopy, macosDownloadHref, windowsDownloadHref } = Astro.pro
                   <a role='menuitem' href={macosDownloadHref} aria-current='true' data-platform-current='macos' data-platform-target='macos' data-analytics-event='download_click'>{baseCopy.downloadMacos}</a>
                 </li>
                 <li role='none'>
+                  <a role='menuitem' href={macosAppStoreHref} data-analytics-event='download_click' target='_blank' rel='noopener noreferrer'>{baseCopy.downloadAppStore}</a>
+                </li>
+                <li role='none'>
                   <a role='menuitem' href={windowsDownloadHref} data-platform-current='windows' data-platform-target='windows' data-analytics-event='download_click' target='_blank' rel='noopener noreferrer'>{baseCopy.getItWindows}</a>
                 </li>
               </ul>
@@ -91,6 +98,11 @@ const { baseCopy, heroCopy, macosDownloadHref, windowsDownloadHref } = Astro.pro
     </div>
 
     <figure>
+      {Object.values(heroCopy.orbitLinks).map((label, index) => (
+        <div class={`orbit orbit-${index + 1}`}>
+          <a class='hero-link' href={whatsNewHref}>{label}</a>
+        </div>
+      ))}
       <Image class='character' src={imgHeroAnn} width={imgHeroAnn.width / 2} densities={[2]} alt={heroCopy.alt} />
     </figure>
   </div>

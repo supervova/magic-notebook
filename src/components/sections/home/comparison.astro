@@ -171,7 +171,7 @@ const { baseCopy, comparisonCopy, macosDownloadHref, windowsDownloadHref } = Ast
           <th scope='row' class='visually-hidden'>{comparisonCopy.downloadApp}</th>
           <td class='cell-featured cell-last'>
             <a class='btn btn-primary' href={macosDownloadHref} data-platform-target='macos' data-analytics-event='download_click' set:text={baseCopy.downloadMacos}></a>
-            <a class='btn btn-primary' href={windowsDownloadHref} data-platform-target='windows' data-analytics-event='download_click' set:text={baseCopy.getItWindows}></a>
+            <a class='btn btn-primary' href={windowsDownloadHref} data-platform-target='windows' data-analytics-event='download_click' hidden set:text={baseCopy.getItWindows}></a>
           </td>
           <td class='cell-empty' colspan='3'></td>
         </tr>

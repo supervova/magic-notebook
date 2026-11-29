@@ -1,5 +1,7 @@
 ---
 import { Image } from 'astro:assets';
+import { latestReleaseDate } from '../../../config/app-release';
+import type { Locale } from '../../../i18n/config';
 
 import Icon from '../../ui/icon.astro';
 
@@ -34,13 +36,22 @@ interface HeroCopy {
 interface Props {
   baseCopy: BaseCopy;
   heroCopy: HeroCopy;
+  locale: Locale;
   whatsNewHref: string;
   macosAppStoreHref: string;
   macosDownloadHref: string;
   windowsDownloadHref: string;
 }
 
-const { baseCopy, heroCopy, macosAppStoreHref, macosDownloadHref, windowsDownloadHref, whatsNewHref } = Astro.props;
+const { baseCopy, heroCopy, locale, macosAppStoreHref, macosDownloadHref, windowsDownloadHref, whatsNewHref } = Astro.props;
+const releaseDateLabel = new Intl.DateTimeFormat(locale, {
+  day: 'numeric',
+  month: 'short',
+  timeZone: 'UTC',
+})
+  .formatToParts(new Date(`${latestReleaseDate}T00:00:00Z`))
+  .map(({ type, value }) => type === 'month' ? value.replace(/\.$/u, '') : value)
+  .join('');
 ---
 
 <section class='hero'>
@@ -100,7 +111,12 @@ const { baseCopy, heroCopy, macosAppStoreHref, macosDownloadHref, windowsDownloa
     <figure>
       {Object.values(heroCopy.orbitLinks).map((label, index) => (
         <div class={`orbit orbit-${index + 1}`}>
-          <a class='hero-link' href={whatsNewHref}>{label}</a>
+          <a class='hero-link' href={whatsNewHref}>
+            <span>
+              <time datetime={latestReleaseDate}>{releaseDateLabel}</time>
+            </span>
+            {label}
+          </a>
         </div>
       ))}
       <Image class='character' src={imgHeroAnn} width={imgHeroAnn.width / 2} densities={[2]} alt={heroCopy.alt} />

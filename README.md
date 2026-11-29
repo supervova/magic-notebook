@@ -34,15 +34,16 @@ Official website for **Magic Notebook** — a calm, writing-first desktop app fo
 
 ## Commands
 
-| Command                        | Action                                                |
-| :----------------------------- | :---------------------------------------------------- |
-| `pnpm dev -- --host`           | Starts local dev server at `localhost:4321`           |
-| `pnpm install`                 | Installs dependencies                                 |
-| `pnpm build`                   | Build your production site to `./dist/`               |
-| `pnpm preview`                 | Preview your build locally, before deploying          |
-| `pnpm astro ...`               | Run CLI commands like `astro add`, `astro check`      |
-| `pnpm astro -- --help`         | Get help using the Astro CLI                          |
-| `pnpm outdated --format table` | Shows a table of outdated dependencies in the project |
+| Command                        | Action                                                     |
+| :----------------------------- | :--------------------------------------------------------- |
+| `pnpm dev -- --host`           | Starts local dev server at `localhost:4321`                |
+| `pnpm exec astro dev stop`     | Stop astro if another astro dev server is already running. |
+| `pnpm install`                 | Installs dependencies                                      |
+| `pnpm build`                   | Build your production site to `./dist/`                    |
+| `pnpm preview`                 | Preview your build locally, before deploying               |
+| `pnpm astro ...`               | Run CLI commands like `astro add`, `astro check`           |
+| `pnpm astro -- --help`         | Get help using the Astro CLI                               |
+| `pnpm outdated --format table` | Shows a table of outdated dependencies in the project      |
 
 ## Contact Form
 

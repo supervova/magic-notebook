@@ -13,6 +13,7 @@ export const uk = {
     getIt: 'Завантажити',
     getItWindows: 'Завантажити для Windows',
     logo: 'Логотип',
+    madeBy: 'Створено Володимиром Нікішиним',
     scrollDown: 'Прокрутити вниз',
   },
   nav: {

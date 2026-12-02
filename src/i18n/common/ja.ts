@@ -13,6 +13,7 @@ export const ja = {
     getIt: '入手',
     getItWindows: 'Windows 版を入手',
     logo: 'ロゴ',
+    madeBy: 'Vladimir Nikishin 制作',
     scrollDown: '下へスクロール',
   },
   nav: {

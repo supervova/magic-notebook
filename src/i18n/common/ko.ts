@@ -13,6 +13,7 @@ export const ko = {
     getIt: '다운로드',
     getItWindows: 'Windows용 다운로드',
     logo: '로고',
+    madeBy: 'Vladimir Nikishin 제작',
     scrollDown: '아래로 스크롤',
   },
   nav: {

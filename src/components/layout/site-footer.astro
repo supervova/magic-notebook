@@ -6,6 +6,7 @@ import Icon from '../ui/icon.astro';
 
 interface BaseCopy {
   footer: string;
+  madeBy: string;
 }
 
 interface NavCopy {
@@ -28,7 +29,8 @@ const currentYear = new Date().getFullYear();
 <footer class='footer'>
   <div class='container'>
     <div class='layout'>
-      <p class='copy'>© Magic Notebook {currentYear}</p>
+      <p class='copy'>© {currentYear} Magic Notebook · <a href={`https://design.magic-notebook.com${locale === 'ru' ? '' : '/en'}`} target="_blank" rel="noopener noreferrer">{baseCopy.madeBy}</a></p>
+
       <nav aria-label={baseCopy.footer}>
         <a href={getLocalizedPath(locale, 'contact-us')}>{navCopy.contact}</a>
         <a href={getLocalizedPath(locale, 'support-project')}>{navCopy.supportTheProject}</a>

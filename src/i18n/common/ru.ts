@@ -13,6 +13,7 @@ export const ru = {
     getIt: 'Установить',
     getItWindows: 'Установить для Windows',
     logo: 'Логотип',
+    madeBy: 'Сделано Владимиром Никишиным',
     scrollDown: 'Прокрутите вниз',
   },
   nav: {

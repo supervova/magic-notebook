@@ -13,6 +13,7 @@ export const pt = {
     getIt: 'Baixar',
     getItWindows: 'Baixar para Windows',
     logo: 'Logotipo',
+    madeBy: 'Criado por Vladimir Nikishin',
     scrollDown: 'Rolar para baixo',
   },
   nav: {

@@ -13,6 +13,7 @@ export const en = {
     getIt: 'Get it',
     getItWindows: 'Get it for Windows',
     logo: 'Logo',
+    madeBy: 'Made by Vladimir Nikishin',
     scrollDown: 'Scroll down',
   },
   nav: {

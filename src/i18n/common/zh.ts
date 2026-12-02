@@ -13,6 +13,7 @@ export const zh = {
     getIt: '获取',
     getItWindows: '获取 Windows 版',
     logo: '标志',
+    madeBy: '由 Vladimir Nikishin 制作',
     scrollDown: '向下滚动',
   },
   nav: {

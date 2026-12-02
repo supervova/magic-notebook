@@ -50,6 +50,11 @@
         margin-bottom: 0;
       }
 
+      .copy a,
+      nav a {
+        white-space: nowrap;
+      }
+
       nav {
         display: flex;
         align-items: center;

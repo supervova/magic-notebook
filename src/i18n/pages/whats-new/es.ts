@@ -31,6 +31,37 @@ export const es: WhatsNewDictionary = {
 
   releases: [
     {
+      date: '15 de diciembre de 2026',
+      version: '1.4.0',
+      items: [
+        {
+          tone: 'improvement',
+          text: 'Minibloc de notas renovado. Ya no es simplemente la aplicación principal abierta desde el área de notificación o la barra de menús. Ahora cuenta con su propia ventana, diseñada para tomar notas rápidas sin salir de la aplicación que estás utilizando. Cuando necesites trabajar más a fondo en una nota, puedes continuar en la ventana principal.',
+        },
+        {
+          tone: 'new',
+          text: 'Documentos de acceso rápido. Ten siempre a mano las notas que necesitas para distintos proyectos y tareas cotidianas. Están disponibles en la barra lateral y en el minibloc de notas, independientemente de la carpeta de trabajo abierta.',
+        },
+        {
+          tone: 'new',
+          text: 'Dos tamaños de interfaz. Elige «Normal» o «Grande» en los ajustes para cambiar el tamaño del texto y los iconos de la interfaz. El tamaño del texto de tus documentos no cambia.',
+        },
+        {
+          tone: 'improvement',
+          text: 'Nueva ubicación de los documentos abiertos. En lugar de pestañas horizontales, Magic Notebook utiliza una lista desplegable de documentos abiertos. Ahora tiene su propio menú, accesible desde la barra inferior.',
+        },
+        {
+          tone: 'new',
+          text: 'Barra de formato flotante. Puede aparecer junto al texto seleccionado. Actívala en los ajustes o sigue utilizando los menús de formato habituales de la barra inferior.',
+        },
+      ],
+      images: [
+        '2026-12-06-mini-notebook',
+        '2026-12-06-files',
+        '2026-12-06-floating-toolbar',
+      ],
+    },
+    {
       date: '1 de octubre de 2026',
       version: '1.3.1',
       items: [

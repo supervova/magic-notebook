@@ -5,10 +5,10 @@ export const ko = {
   },
   hero: {
     orbitLinks: {
-      link01: 'App Store',
-      link02: '작은 개선 사항',
-      link03: '작은 오류 수정',
-      link04: 'Mac App Store',
+      link01: '새롭게 바뀐 미니 노트',
+      link02: '컴팩트한 인터페이스',
+      link03: '새로운 열린 문서 목록',
+      link04: '플로팅 서식 도구 모음',
     },
     eyebrow: '텍스트 에디터',
     title: '직접 쓰세요. 더 편하게 쓰세요',

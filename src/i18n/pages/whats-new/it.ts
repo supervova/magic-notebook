@@ -31,6 +31,37 @@ export const it: WhatsNewDictionary = {
 
   releases: [
     {
+      date: '15 dicembre 2026',
+      version: '1.4.0',
+      items: [
+        {
+          tone: 'improvement',
+          text: 'Mini blocco note rinnovato. Non è più semplicemente l’app principale aperta dall’area di notifica o dalla barra dei menu. Ora dispone di una finestra dedicata agli appunti veloci, per annotare un pensiero senza lasciare l’app che stai utilizzando. Quando vuoi approfondire il lavoro, puoi continuare a modificare la stessa nota nella finestra principale.',
+        },
+        {
+          tone: 'new',
+          text: 'Documenti ad accesso rapido. Tieni sempre a portata di mano gli appunti utili ai tuoi diversi progetti e alle attività quotidiane. Sono disponibili nella barra laterale e nel mini blocco note, indipendentemente dalla cartella di lavoro aperta.',
+        },
+        {
+          tone: 'new',
+          text: 'Due dimensioni dell’interfaccia. Scegli «Normale» o «Grande» nelle impostazioni per modificare le dimensioni del testo e delle icone dell’interfaccia. Le dimensioni del testo nei documenti rimangono invariate.',
+        },
+        {
+          tone: 'improvement',
+          text: 'Nuova posizione dei documenti aperti. Al posto delle schede orizzontali, Magic Notebook utilizza un elenco a discesa dei documenti aperti. Ora l’elenco ha un menu dedicato, accessibile dalla barra inferiore.',
+        },
+        {
+          tone: 'new',
+          text: 'Barra di formattazione mobile. Può comparire accanto al testo selezionato. Attivala nelle impostazioni oppure continua a usare i consueti menu di formattazione nella barra inferiore.',
+        },
+      ],
+      images: [
+        '2026-12-06-mini-notebook',
+        '2026-12-06-files',
+        '2026-12-06-floating-toolbar',
+      ],
+    },
+    {
       date: '1 ottobre 2026',
       version: '1.3.1',
       items: [

@@ -31,6 +31,37 @@ export const fr: WhatsNewDictionary = {
 
   releases: [
     {
+      date: '15 décembre 2026',
+      version: '1.4.0',
+      items: [
+        {
+          tone: 'improvement',
+          text: 'Mini-bloc-notes repensé. Il ne s’agit plus simplement de l’application principale ouverte depuis la zone de notification ou la barre des menus. Le mini-bloc-notes dispose désormais de sa propre fenêtre, conçue pour prendre des notes rapidement sans quitter l’application en cours d’utilisation. Pour approfondir votre travail, retrouvez la même note dans la fenêtre principale.',
+        },
+        {
+          tone: 'new',
+          text: 'Documents en accès rapide. Gardez à portée de main les notes utiles à vos différents projets et activités quotidiennes. Elles sont accessibles dans la barre latérale et le mini-bloc-notes, quel que soit le dossier de travail ouvert.',
+        },
+        {
+          tone: 'new',
+          text: 'Deux tailles d’interface. Choisissez « Normale » ou « Grande » dans les réglages pour ajuster la taille du texte et des icônes de l’interface. La taille du texte de vos documents reste inchangée.',
+        },
+        {
+          tone: 'improvement',
+          text: 'Nouvel emplacement des documents ouverts. Plutôt que des onglets horizontaux, Magic Notebook utilise une liste déroulante des documents ouverts. Celle-ci dispose désormais de son propre menu, accessible depuis la barre inférieure.',
+        },
+        {
+          tone: 'new',
+          text: 'Barre de mise en forme flottante. Elle peut apparaître à côté du texte sélectionné. Activez-la dans les réglages ou continuez à utiliser les menus de mise en forme habituels de la barre inférieure.',
+        },
+      ],
+      images: [
+        '2026-12-06-mini-notebook',
+        '2026-12-06-files',
+        '2026-12-06-floating-toolbar',
+      ],
+    },
+    {
       date: '1er octobre 2026',
       version: '1.3.1',
       items: [

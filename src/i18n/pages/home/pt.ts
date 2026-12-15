@@ -5,10 +5,10 @@ export const pt = {
   },
   hero: {
     orbitLinks: {
-      link01: 'App Store',
-      link02: 'Pequenas melhorias',
-      link03: 'Pequenas correções',
-      link04: 'Mac App Store',
+      link01: 'Mini bloco de notas renovado',
+      link02: 'Interface compacta',
+      link03: 'Nova lista de documentos abertos',
+      link04: 'Barra de formatação flutuante',
     },
     eyebrow: 'Editor de texto',
     title: 'Escreva do seu jeito. Escreva melhor',

@@ -5,10 +5,10 @@ export const ja = {
   },
   hero: {
     orbitLinks: {
-      link01: 'App Store',
-      link02: '細かな改善',
-      link03: '軽微な修正',
-      link04: 'Mac App Store',
+      link01: '新しくなったミニノート',
+      link02: 'コンパクトなインターフェース',
+      link03: '開いているドキュメントの新しい一覧',
+      link04: 'フローティング書式ツールバー',
     },
     eyebrow: 'テキストエディタ',
     title: '自分の言葉で。もっと自然に書く',

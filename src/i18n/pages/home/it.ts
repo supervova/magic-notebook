@@ -5,10 +5,10 @@ export const it = {
   },
   hero: {
     orbitLinks: {
-      link01: 'App Store',
-      link02: 'Piccoli miglioramenti',
-      link03: 'Piccole correzioni',
-      link04: 'Mac App Store',
+      link01: 'Mini blocco note rinnovato',
+      link02: 'Interfaccia compatta',
+      link03: 'Nuovo elenco dei documenti aperti',
+      link04: 'Barra di formattazione mobile',
     },
     eyebrow: 'Editor di testo',
     title: 'Scrivi. Senza distrazioni.',

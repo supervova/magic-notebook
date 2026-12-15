@@ -5,10 +5,10 @@ export const en = {
   },
   hero: {
     orbitLinks: {
-      link01: 'App Store',
-      link02: 'Minor improvements',
-      link03: 'Minor fixes',
-      link04: 'Mac App Store',
+      link01: 'Redesigned Mini Notebook',
+      link02: 'Compact interface',
+      link03: 'New list of open documents',
+      link04: 'Floating formatting toolbar',
     },
     eyebrow: 'Text editor',
     title: 'Human-first writing app',

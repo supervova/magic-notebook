@@ -28,6 +28,37 @@ export const en: WhatsNewDictionary = {
   ],
   releases: [
     {
+      date: 'December 15, 2026',
+      version: '1.4.0',
+      items: [
+        {
+          tone: 'improvement',
+          text: 'Redesigned Mini Notebook. It’s no longer just the main app opened from the system tray or menu bar. It now has its own window designed for quick notes, so you can capture a thought without leaving the app you’re working in. When you need to work on your note in more detail, simply continue in the main window.',
+        },
+        {
+          tone: 'new',
+          text: 'Quick Access Documents. Keep notes you need across projects and everyday tasks close at hand. They’re available in the sidebar and Mini Notebook, regardless of which working folder is open.',
+        },
+        {
+          tone: 'new',
+          text: 'Two interface sizes. Choose Regular or Large in Settings to adjust the size of interface text and icons. The text size in your documents stays the same.',
+        },
+        {
+          tone: 'improvement',
+          text: 'New location for the open documents list. Instead of horizontal tabs, Magic Notebook uses a dropdown list of open documents. It now has its own menu, accessible from the bottom bar.',
+        },
+        {
+          tone: 'new',
+          text: 'Floating formatting toolbar. It can appear next to selected text. Enable it in Settings or keep using the familiar formatting menus in the bottom bar.',
+        },
+      ],
+      images: [
+        '2026-12-06-mini-notebook',
+        '2026-12-06-files',
+        '2026-12-06-floating-toolbar',
+      ],
+    },
+    {
       date: 'October 1, 2026',
       version: '1.3.1',
       items: [

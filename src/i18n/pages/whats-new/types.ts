@@ -17,6 +17,9 @@ export interface WhatsNewItem {
 }
 
 export type WhatsNewImageSource =
+  | '2026-12-06-mini-notebook'
+  | '2026-12-06-files'
+  | '2026-12-06-floating-toolbar'
   | '2026-08-18-macos-doc'
   | '2026-08-18-macos-settings'
   | '2026-08-18-windows-doc'

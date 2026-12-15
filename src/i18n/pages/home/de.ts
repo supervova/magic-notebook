@@ -5,10 +5,10 @@ export const de = {
   },
   hero: {
     orbitLinks: {
-      link01: 'App Store',
-      link02: 'Kleine Verbesserungen',
-      link03: 'Kleine Fehlerbehebungen',
-      link04: 'Mac App Store',
+      link01: 'Überarbeitetes Mini-Notizbuch',
+      link02: 'Kompakte Oberfläche',
+      link03: 'Neue Liste geöffneter Dokumente',
+      link04: 'Schwebende Formatierungsleiste',
     },
     eyebrow: 'Texteditor',
     title: 'Selbst schreiben. Einfach schreiben',

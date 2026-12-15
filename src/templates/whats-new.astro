@@ -2,10 +2,7 @@
 import { appLinks } from '../config/app-links';
 import SiteFooter from '../components/layout/site-footer.astro';
 import SiteHeader from '../components/layout/site-header.astro';
-import imgMacosDoc from '../assets/img/pages/whats-new/2026-08-18-macos-doc.png';
-import imgMacosSettings from '../assets/img/pages/whats-new/2026-08-18-macos-settings.png';
-import imgWindowsDoc from '../assets/img/pages/whats-new/2026-08-18-windows-doc.png';
-import imgWindowsSettings from '../assets/img/pages/whats-new/2026-08-18-windows-settings.png';
+import type { ImageMetadata } from 'astro';
 import type { Locale } from '../i18n/config';
 import type { commonDictionaries } from '../i18n/config';
 import type { WhatsNewDictionary } from '../i18n/pages/whats-new/types';
@@ -27,12 +24,16 @@ const navCopy = commonDictionary.nav;
 const macosAppStoreHref = appLinks.downloads.macosAppStore;
 const macosDownloadHref = appLinks.downloads.macos;
 const windowsDownloadHref = appLinks.downloads.windows;
-const releaseImageSources = {
-  '2026-08-18-macos-doc': imgMacosDoc,
-  '2026-08-18-macos-settings': imgMacosSettings,
-  '2026-08-18-windows-doc': imgWindowsDoc,
-  '2026-08-18-windows-settings': imgWindowsSettings,
-};
+const releaseImages = import.meta.glob<ImageMetadata>(
+  '../assets/img/pages/whats-new/*.{png,jpg,jpeg}',
+  { eager: true, import: 'default' }
+);
+const releaseImageSources = Object.fromEntries(
+  Object.entries(releaseImages).map(([path, source]) => [
+    path.split('/').pop()!.replace(/\.(png|jpe?g)$/, ''),
+    source,
+  ])
+);
 ---
 
 <BaseLayout
@@ -106,9 +107,11 @@ const releaseImageSources = {
             {
               release.images?.map((image) => {
                 const source = releaseImageSources[image];
+                const retinaSource = releaseImageSources[`${image}@2x`];
+                const srcset = retinaSource ? `${source.src} 1x, ${retinaSource.src} 2x` : undefined;
                 const marginClass = image === '2026-08-18-windows-settings' ? 'mt-2lh' : 'mt-3';
 
-                return <img class={marginClass} src={source.src} width={source.width} height={source.height} alt='' loading='lazy' decoding='async' />;
+                return <img class={marginClass} src={source.src} srcset={srcset} width={source.width} height={source.height} alt='' loading='lazy' decoding='async' />;
               })
             }
           </section>

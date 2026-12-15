@@ -28,6 +28,37 @@ export const de: WhatsNewDictionary = {
   ],
   releases: [
     {
+      date: '15. Dezember 2026',
+      version: '1.4.0',
+      items: [
+        {
+          tone: 'improvement',
+          text: 'Überarbeitetes Mini-Notizbuch. Es ist nicht mehr einfach die Haupt-App, die über den Infobereich oder die Menüleiste geöffnet wird. Das Mini-Notizbuch hat jetzt ein eigenes Fenster für schnelle Notizen. So können Sie Gedanken festhalten, ohne die gerade verwendete App zu verlassen. Zum ausführlichen Bearbeiten können Sie dieselbe Notiz im Hauptfenster öffnen.',
+        },
+        {
+          tone: 'new',
+          text: 'Dokumente im Schnellzugriff. Behalten Sie Notizen, die Sie für verschiedene Projekte und alltägliche Aufgaben benötigen, stets griffbereit. Sie sind unabhängig vom geöffneten Arbeitsordner in der Seitenleiste und im Mini-Notizbuch verfügbar.',
+        },
+        {
+          tone: 'new',
+          text: 'Zwei Oberflächengrößen. Wählen Sie in den Einstellungen zwischen „Standard“ und „Groß“, um die Größe von Texten und Symbolen der Benutzeroberfläche anzupassen. Die Schriftgröße Ihrer Dokumente bleibt unverändert.',
+        },
+        {
+          tone: 'improvement',
+          text: 'Neuer Platz für geöffnete Dokumente. Statt horizontaler Tabs verwendet Magic Notebook eine ausklappbare Liste geöffneter Dokumente. Diese befindet sich jetzt in einem eigenen Menü, das über die untere Leiste erreichbar ist.',
+        },
+        {
+          tone: 'new',
+          text: 'Schwebende Formatierungsleiste. Sie kann direkt neben dem markierten Text erscheinen. Aktivieren Sie die Leiste in den Einstellungen oder nutzen Sie weiterhin die gewohnten Formatierungsmenüs in der unteren Leiste.',
+        },
+      ],
+      images: [
+        '2026-12-06-mini-notebook',
+        '2026-12-06-files',
+        '2026-12-06-floating-toolbar',
+      ],
+    },
+    {
       date: '1. Oktober 2026',
       version: '1.3.1',
       items: [

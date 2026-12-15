@@ -5,10 +5,10 @@ export const zh = {
   },
   hero: {
     orbitLinks: {
-      link01: 'App Store',
-      link02: '细节改进',
-      link03: '问题修复',
-      link04: 'Mac App Store',
+      link01: '全新设计的迷你记事本',
+      link02: '紧凑界面',
+      link03: '全新的已打开文档列表',
+      link04: '浮动格式工具栏',
     },
     eyebrow: '文本编辑器',
     title: '自己写。轻松写',

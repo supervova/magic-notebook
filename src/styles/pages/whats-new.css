@@ -49,6 +49,12 @@
     .release-note + .release-note h2 {
       @mixin text-format h3;
     }
+
+    .release-note img {
+      border-radius: var(--radius-md);
+      outline: 1px solid var(--color-border-dark);
+      outline-offset: -1px;
+    }
   }
 }
 
